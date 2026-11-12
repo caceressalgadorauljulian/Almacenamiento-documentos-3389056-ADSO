@@ -1,0 +1,86 @@
+<mxfile host="Electron">
+  <diagram name="Página-1" id="BSmRpXBgYXMl8Rsd4_om">
+    <mxGraphModel dx="822" dy="568" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="1Cb-GDDUfxgScP4yxm5i-7" edge="1" parent="1" source="XfFiJI0moq_zWPe3eWGR-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="XfFiJI0moq_zWPe3eWGR-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XfFiJI0moq_zWPe3eWGR-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Inicio&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="70" x="320" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="1Cb-GDDUfxgScP4yxm5i-8" edge="1" parent="1" source="XfFiJI0moq_zWPe3eWGR-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="1Cb-GDDUfxgScP4yxm5i-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XfFiJI0moq_zWPe3eWGR-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="suma &amp;lt;- 0&lt;div&gt;i &amp;lt;- 1&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="95" x="307.5" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="1Cb-GDDUfxgScP4yxm5i-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Fin" vertex="1">
+          <mxGeometry height="40" width="70" x="320" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="1Cb-GDDUfxgScP4yxm5i-15" edge="1" parent="1" source="1Cb-GDDUfxgScP4yxm5i-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="1Cb-GDDUfxgScP4yxm5i-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aHwo7unWE3I24ya56QHl-8" edge="1" parent="1" source="1Cb-GDDUfxgScP4yxm5i-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="aHwo7unWE3I24ya56QHl-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="490" y="240.05" />
+              <mxPoint x="490" y="605" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1Cb-GDDUfxgScP4yxm5i-2" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="i &amp;lt;= 5?" vertex="1">
+          <mxGeometry height="120" width="180" x="265" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="aHwo7unWE3I24ya56QHl-9" edge="1" parent="1" source="1Cb-GDDUfxgScP4yxm5i-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="aHwo7unWE3I24ya56QHl-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1Cb-GDDUfxgScP4yxm5i-3" parent="1" style="shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Leer precio" vertex="1">
+          <mxGeometry height="40" width="145" x="282.5" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="1Cb-GDDUfxgScP4yxm5i-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="No" vertex="1">
+          <mxGeometry height="30" width="60" x="410" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="1Cb-GDDUfxgScP4yxm5i-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Si" vertex="1">
+          <mxGeometry height="30" width="60" x="350" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="aHwo7unWE3I24ya56QHl-10" edge="1" parent="1" source="aHwo7unWE3I24ya56QHl-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="aHwo7unWE3I24ya56QHl-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aHwo7unWE3I24ya56QHl-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="suma &amp;lt;- suma + precio" vertex="1">
+          <mxGeometry height="40" width="137.5" x="286.25" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="aHwo7unWE3I24ya56QHl-11" edge="1" parent="1" source="aHwo7unWE3I24ya56QHl-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1Cb-GDDUfxgScP4yxm5i-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="245.05" y="520.05" />
+              <mxPoint x="245.05" y="240.05" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aHwo7unWE3I24ya56QHl-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="i &amp;lt;- i + 1" vertex="1">
+          <mxGeometry height="40" width="95" x="307.5" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="aHwo7unWE3I24ya56QHl-12" edge="1" parent="1" source="aHwo7unWE3I24ya56QHl-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="aHwo7unWE3I24ya56QHl-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aHwo7unWE3I24ya56QHl-3" parent="1" style="shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Leer tasaCambio" vertex="1">
+          <mxGeometry height="40" width="145" x="282.5" y="585" as="geometry" />
+        </mxCell>
+        <mxCell id="aHwo7unWE3I24ya56QHl-13" edge="1" parent="1" source="aHwo7unWE3I24ya56QHl-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="aHwo7unWE3I24ya56QHl-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aHwo7unWE3I24ya56QHl-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&amp;nbsp;totalPesos &amp;lt;- (suma x tasaCambio)" vertex="1">
+          <mxGeometry height="40" width="152.5" x="278.75" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="aHwo7unWE3I24ya56QHl-14" edge="1" parent="1" source="aHwo7unWE3I24ya56QHl-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="1Cb-GDDUfxgScP4yxm5i-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aHwo7unWE3I24ya56QHl-5" parent="1" style="shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Mostrar totalPesos" vertex="1">
+          <mxGeometry height="40" width="145" x="282.5" y="745" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
