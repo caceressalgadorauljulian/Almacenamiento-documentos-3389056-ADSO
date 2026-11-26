@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inventario — La Granja</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-pantalla="inventario">
+  <header class="encabezado">
+    <p class="encabezado__marca">La Granja — Sistema de gestión de fruta congelada</p>
+    <p class="encabezado__usuario">Nombre Apellido — Rol</p>
+    <a class="boton-salir" href="index.html">Cerrar sesión</a>
+  </header>
+
+  <nav class="menu" aria-label="Menú principal">
+    <ul class="menu__lista" id="menu-principal"></ul>
+  </nav>
+
+  <main class="principal">
+    <h1 class="titulo">Inventario</h1>
+
+    <p class="mensaje mensaje--exito" id="mensaje-inventario" role="status" hidden></p>
+
+    <form class="buscador" id="formulario-busqueda" action="inventario.html" method="get" role="search">
+      <p class="campo buscador__campo">
+        <label class="campo__etiqueta" for="buscar">Buscar por nombre o código</label>
+        <input class="campo__control" type="search" id="buscar" name="buscar" placeholder="FR-001 o Fresa">
+      </p>
+      <p class="acciones-formulario">
+        <button class="boton boton--primario" type="submit">Buscar</button>
+      </p>
+    </form>
+
+    <p>
+      <a class="enlace" href="nuevo-producto.html">Nuevo producto</a>
+      <a class="enlace" href="movimiento.html">Registrar movimiento</a>
+    </p>
+
+    <div class="tabla-contenedor" id="contenedor-inventario">
+      <table class="tabla">
+        <caption class="tabla__titulo">Productos en inventario</caption>
+        <thead>
+          <tr>
+            <th scope="col">Código</th>
+            <th scope="col">Producto</th>
+            <th scope="col">Categoría</th>
+            <th scope="col">Unidad</th>
+            <th scope="col">Precio unitario</th>
+            <th scope="col">Stock actual</th>
+            <th scope="col">Stock mínimo</th>
+            <th scope="col">Estado</th>
+          </tr>
+        </thead>
+        <tbody id="cuerpo-inventario"></tbody>
+      </table>
+    </div>
+
+    <p class="lista-vacia" id="inventario-vacio" hidden></p>
+
+    <p class="ayuda">RF01 · HU-03</p>
+  </main>
+
+  <footer class="pie">
+    <p>La Granja — Sistema de gestión de fruta congelada. Datos de ejemplo.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

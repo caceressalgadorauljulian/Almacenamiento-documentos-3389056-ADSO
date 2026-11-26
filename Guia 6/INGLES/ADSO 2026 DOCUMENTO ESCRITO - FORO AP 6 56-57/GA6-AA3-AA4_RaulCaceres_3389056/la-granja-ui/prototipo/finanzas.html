@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ingresos y egresos — La Granja</title>
+</head>
+<body>
+  <header>
+    <p><strong>La Granja</strong> — Sistema de gestión de fruta congelada</p>
+    <p>Patricia Salas — Gerente</p>
+    <p><a href="index.html">Cerrar sesión</a></p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="panel.html">Panel</a></li>
+      <li><a href="reporte-ventas.html">Reporte de ventas</a></li>
+      <li><a href="reporte-inventario.html">Reporte de inventario</a></li>
+      <li><a href="finanzas.html">Ingresos y egresos</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Ingresos y egresos</h1>
+
+    <form action="finanzas.html" method="get">
+      <p>
+        <label for="categoria">Categoría (obligatorio)</label><br>
+        <select id="categoria" name="categoria">
+          <option value="">Selecciona una categoría</option>
+          <option value="venta">Venta (ingreso)</option>
+          <option value="domicilio">Domicilio (ingreso)</option>
+          <option value="compra-insumos">Compra de insumos (egreso)</option>
+          <option value="pago-servicios">Pago de servicios (egreso)</option>
+        </select>
+      </p>
+      <p>El tipo (ingreso o egreso) lo define la categoría y se muestra al elegirla.</p>
+      <p>
+        <label for="monto">Monto (obligatorio, mayor que 0)</label><br>
+        <input type="number" id="monto" name="monto" min="0" step="0.01" value="150000">
+      </p>
+      <p>
+        <label for="fecha">Fecha (obligatorio)</label><br>
+        <input type="date" id="fecha" name="fecha" value="2026-11-19">
+      </p>
+      <p>
+        <label for="medio-pago">Medio de pago (obligatorio)</label><br>
+        <select id="medio-pago" name="medio_pago">
+          <option value="">Selecciona el medio de pago</option>
+          <option value="efectivo">Efectivo</option>
+          <option value="bancario">Bancario</option>
+        </select>
+      </p>
+      <p>
+        <button type="submit">Registrar movimiento</button>
+      </p>
+    </form>
+
+    <form action="finanzas.html" method="get">
+      <p>
+        <label for="desde">Fecha desde</label><br>
+        <input type="date" id="desde" name="desde" value="2026-11-01">
+      </p>
+      <p>
+        <label for="hasta">Fecha hasta</label><br>
+        <input type="date" id="hasta" name="hasta" value="2026-11-19">
+      </p>
+      <p>
+        <button type="submit">Filtrar movimientos</button>
+      </p>
+    </form>
+
+    <table>
+      <caption>Movimientos del período</caption>
+      <thead>
+        <tr>
+          <th scope="col">Fecha</th>
+          <th scope="col">Categoría</th>
+          <th scope="col">Tipo</th>
+          <th scope="col">Medio de pago</th>
+          <th scope="col">Monto</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>18/11/2026</td>
+          <td>Venta</td>
+          <td>Ingreso</td>
+          <td>Bancario</td>
+          <td>$ 425.000</td>
+        </tr>
+        <tr>
+          <td>17/11/2026</td>
+          <td>Compra de insumos</td>
+          <td>Egreso</td>
+          <td>Efectivo</td>
+          <td>$ 180.000</td>
+        </tr>
+        <tr>
+          <td>16/11/2026</td>
+          <td>Domicilio</td>
+          <td>Ingreso</td>
+          <td>Efectivo</td>
+          <td>$ 25.000</td>
+        </tr>
+        <tr>
+          <td>15/11/2026</td>
+          <td>Pago de servicios</td>
+          <td>Egreso</td>
+          <td>Bancario</td>
+          <td>$ 210.000</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table>
+      <caption>Balance del período</caption>
+      <tbody>
+        <tr>
+          <th scope="row">Total ingresos</th>
+          <td>$ 450.000</td>
+        </tr>
+        <tr>
+          <th scope="row">Total egresos</th>
+          <td>$ 390.000</td>
+        </tr>
+        <tr>
+          <th scope="row">Balance</th>
+          <td>$ 60.000</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>

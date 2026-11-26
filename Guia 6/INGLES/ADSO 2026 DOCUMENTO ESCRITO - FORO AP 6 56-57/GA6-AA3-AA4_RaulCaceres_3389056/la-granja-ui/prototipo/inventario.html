@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inventario — La Granja</title>
+</head>
+<body>
+  <header>
+    <p><strong>La Granja</strong> — Sistema de gestión de fruta congelada</p>
+    <p>Carlos Ruiz — Encargado de bodega</p>
+    <p><a href="index.html">Cerrar sesión</a></p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="panel.html">Panel</a></li>
+      <li><a href="inventario.html">Inventario</a></li>
+      <li><a href="nuevo-producto.html">Nuevo producto</a></li>
+      <li><a href="movimiento.html">Registrar movimiento</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Inventario</h1>
+
+    <form action="inventario.html" method="get">
+      <p>
+        <label for="buscar">Buscar por nombre o código</label><br>
+        <input type="search" id="buscar" name="buscar" placeholder="FR-001 o Fresa">
+      </p>
+      <p>
+        <button type="submit">Buscar</button>
+      </p>
+    </form>
+
+    <p>
+      <a href="nuevo-producto.html">Nuevo producto</a> |
+      <a href="movimiento.html">Registrar movimiento</a>
+    </p>
+
+    <table>
+      <caption>Productos en inventario</caption>
+      <thead>
+        <tr>
+          <th scope="col">Código</th>
+          <th scope="col">Producto</th>
+          <th scope="col">Categoría</th>
+          <th scope="col">Unidad</th>
+          <th scope="col">Precio unitario</th>
+          <th scope="col">Stock actual</th>
+          <th scope="col">Stock mínimo</th>
+          <th scope="col">Estado</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>FR-001</td>
+          <td>Fresa congelada IQF</td>
+          <td>Fruta entera</td>
+          <td>Kilos</td>
+          <td>$ 8.500</td>
+          <td>120</td>
+          <td>40</td>
+          <td>Disponible</td>
+        </tr>
+        <tr>
+          <td>MN-002</td>
+          <td>Mango congelado en cubos</td>
+          <td>Fruta trozada</td>
+          <td>Kilos</td>
+          <td>$ 9.200</td>
+          <td>35</td>
+          <td>50</td>
+          <td>Stock bajo</td>
+        </tr>
+        <tr>
+          <td>PL-003</td>
+          <td>Pulpa de mora</td>
+          <td>Pulpa</td>
+          <td>Kilos</td>
+          <td>$ 11.000</td>
+          <td>72</td>
+          <td>30</td>
+          <td>Disponible</td>
+        </tr>
+        <tr>
+          <td>AR-004</td>
+          <td>Arándano congelado</td>
+          <td>Fruta entera</td>
+          <td>Kilos</td>
+          <td>$ 14.800</td>
+          <td>18</td>
+          <td>25</td>
+          <td>Stock bajo</td>
+        </tr>
+        <tr>
+          <td>PI-005</td>
+          <td>Piña congelada en rodajas</td>
+          <td>Fruta trozada</td>
+          <td>Kilos</td>
+          <td>$ 7.400</td>
+          <td>64</td>
+          <td>20</td>
+          <td>Disponible</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>

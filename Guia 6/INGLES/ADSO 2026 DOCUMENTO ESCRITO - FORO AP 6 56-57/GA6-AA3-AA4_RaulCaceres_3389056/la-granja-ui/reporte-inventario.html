@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reporte de inventario — La Granja</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-pantalla="reporte-inventario">
+  <header class="encabezado">
+    <p class="encabezado__marca">La Granja — Sistema de gestión de fruta congelada</p>
+    <p class="encabezado__usuario">Nombre Apellido — Rol</p>
+    <a class="boton-salir" href="index.html">Cerrar sesión</a>
+  </header>
+
+  <nav class="menu" aria-label="Menú principal">
+    <ul class="menu__lista" id="menu-principal"></ul>
+  </nav>
+
+  <main class="principal">
+    <h1 class="titulo">Reporte de inventario</h1>
+
+    <form class="buscador" id="formulario-busqueda-reporte" action="reporte-inventario.html" method="get" role="search" novalidate>
+      <p class="campo buscador__campo">
+        <label class="campo__etiqueta" for="buscar">Buscar por nombre o código</label>
+        <input class="campo__control" type="search" id="buscar" name="buscar" placeholder="AR-004 o Arándano">
+      </p>
+      <p class="acciones-formulario">
+        <button class="boton boton--primario" type="submit">Buscar</button>
+      </p>
+    </form>
+
+    <div class="tabla-contenedor" id="contenedor-reporte-inventario">
+      <table class="tabla">
+        <caption class="tabla__titulo">Inventario actual</caption>
+        <thead>
+          <tr>
+            <th scope="col">Código</th>
+            <th scope="col">Producto</th>
+            <th scope="col">Unidad</th>
+            <th scope="col">Stock actual</th>
+            <th scope="col">Stock mínimo</th>
+            <th scope="col">Estado</th>
+          </tr>
+        </thead>
+        <tbody id="cuerpo-reporte-inventario"></tbody>
+      </table>
+    </div>
+
+    <p class="lista-vacia" id="reporte-inventario-vacio" hidden>No hay productos registrados.</p>
+
+    <p class="acciones-formulario">
+      <button class="boton boton--secundario" type="button" id="exportar-reporte">Exportar a PDF</button>
+    </p>
+
+    <p class="ayuda">Abre el diálogo de impresión del navegador para guardar el reporte como PDF.</p>
+    <p class="ayuda">RF12 · HU-10</p>
+  </main>
+
+  <footer class="pie">
+    <p>La Granja — Sistema de gestión de fruta congelada. Datos de ejemplo.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

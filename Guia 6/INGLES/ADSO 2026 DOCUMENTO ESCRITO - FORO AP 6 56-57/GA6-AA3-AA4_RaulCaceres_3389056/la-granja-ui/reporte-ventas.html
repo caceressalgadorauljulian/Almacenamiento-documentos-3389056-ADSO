@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reporte de ventas — La Granja</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-pantalla="reporte-ventas">
+  <header class="encabezado">
+    <p class="encabezado__marca">La Granja — Sistema de gestión de fruta congelada</p>
+    <p class="encabezado__usuario">Nombre Apellido — Rol</p>
+    <a class="boton-salir" href="index.html">Cerrar sesión</a>
+  </header>
+
+  <nav class="menu" aria-label="Menú principal">
+    <ul class="menu__lista" id="menu-principal"></ul>
+  </nav>
+
+  <main class="principal">
+    <h1 class="titulo">Reporte de ventas</h1>
+
+    <form class="filtros" id="formulario-reporte-ventas" action="reporte-ventas.html" method="get" novalidate>
+      <p class="campo">
+        <label class="campo__etiqueta" for="desde">Fecha desde</label>
+        <input class="campo__control" type="date" id="desde" name="desde" aria-describedby="error-desde">
+        <span class="campo__error" id="error-desde" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="hasta">Fecha hasta</label>
+        <input class="campo__control" type="date" id="hasta" name="hasta" aria-describedby="error-hasta">
+        <span class="campo__error" id="error-hasta" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="vendedor">Vendedor (opcional)</label>
+        <select class="campo__control" id="vendedor" name="vendedor">
+          <option value="">Todos los vendedores</option>
+        </select>
+      </p>
+
+      <p class="acciones-formulario">
+        <button class="boton boton--primario" type="submit">Aplicar filtros</button>
+      </p>
+    </form>
+
+    <div class="tabla-contenedor" id="contenedor-reporte-ventas">
+      <table class="tabla">
+        <caption class="tabla__titulo">Ventas del período</caption>
+        <thead>
+          <tr>
+            <th scope="col">Fecha</th>
+            <th scope="col">Cliente</th>
+            <th scope="col">Vendedor</th>
+            <th scope="col">Total</th>
+          </tr>
+        </thead>
+        <tbody id="cuerpo-reporte-ventas"></tbody>
+        <tfoot class="tabla__pie" id="pie-reporte-ventas" hidden>
+          <tr>
+            <th scope="row" colspan="3">Total del período</th>
+            <td id="total-reporte-ventas">$ 0</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+
+    <p class="lista-vacia" id="reporte-ventas-vacio" hidden>No hay ventas registradas en el período seleccionado.</p>
+
+    <p class="acciones-formulario">
+      <button class="boton boton--secundario" type="button" id="exportar-reporte-ventas">Exportar a PDF</button>
+    </p>
+
+    <p class="ayuda">Abre el diálogo de impresión del navegador para guardar el reporte como PDF.</p>
+    <p class="ayuda">RF11 · HU-09</p>
+  </main>
+
+  <footer class="pie">
+    <p>La Granja — Sistema de gestión de fruta congelada. Datos de ejemplo.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

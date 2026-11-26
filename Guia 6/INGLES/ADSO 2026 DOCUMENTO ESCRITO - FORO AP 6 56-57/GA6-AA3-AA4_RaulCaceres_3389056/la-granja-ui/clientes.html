@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clientes — La Granja</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-pantalla="clientes">
+  <header class="encabezado">
+    <p class="encabezado__marca">La Granja — Sistema de gestión de fruta congelada</p>
+    <p class="encabezado__usuario">Nombre Apellido — Rol</p>
+    <a class="boton-salir" href="index.html">Cerrar sesión</a>
+  </header>
+
+  <nav class="menu" aria-label="Menú principal">
+    <ul class="menu__lista" id="menu-principal"></ul>
+  </nav>
+
+  <main class="principal">
+    <h1 class="titulo">Clientes</h1>
+
+    <p class="mensaje mensaje--exito" id="mensaje-clientes" role="status" hidden></p>
+
+    <form class="buscador" id="formulario-busqueda-clientes" action="clientes.html" method="get" role="search" novalidate>
+      <p class="campo buscador__campo">
+        <label class="campo__etiqueta" for="buscar">Buscar por nombre o documento</label>
+        <input class="campo__control" type="search" id="buscar" name="buscar" placeholder="Comercial El Rosal o 900123456">
+      </p>
+      <p class="acciones-formulario">
+        <button class="boton boton--primario" type="submit">Buscar</button>
+      </p>
+    </form>
+
+    <p>
+      <a class="enlace" href="nuevo-cliente.html">Nuevo cliente</a>
+      <a class="enlace" href="nueva-venta.html">Nueva venta</a>
+    </p>
+
+    <div class="tabla-contenedor" id="contenedor-clientes">
+      <table class="tabla">
+        <caption class="tabla__titulo">Clientes registrados</caption>
+        <thead>
+          <tr>
+            <th scope="col">Nombre</th>
+            <th scope="col">Documento</th>
+            <th scope="col">Teléfono</th>
+          </tr>
+        </thead>
+        <tbody id="cuerpo-clientes"></tbody>
+      </table>
+    </div>
+
+    <p class="lista-vacia" id="clientes-vacio" hidden>No hay clientes registrados.</p>
+
+    <section id="historial-cliente">
+      <h2 class="titulo" id="titulo-historial">Historial de compras</h2>
+
+      <div class="tabla-contenedor" id="contenedor-historial">
+        <table class="tabla">
+          <caption class="tabla__titulo">Compras del cliente</caption>
+          <thead>
+            <tr>
+              <th scope="col">Fecha</th>
+              <th scope="col">Comprobante</th>
+              <th scope="col">Total</th>
+            </tr>
+          </thead>
+          <tbody id="cuerpo-historial"></tbody>
+        </table>
+      </div>
+
+      <p class="lista-vacia" id="historial-vacio" hidden>Selecciona un cliente para ver su historial.</p>
+    </section>
+
+    <p class="ayuda">RF07, RF08 · HU-07</p>
+  </main>
+
+  <footer class="pie">
+    <p>La Granja — Sistema de gestión de fruta congelada. Datos de ejemplo.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Historial de producción — La Granja</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-pantalla="historial-produccion">
+  <header class="encabezado">
+    <p class="encabezado__marca">La Granja — Sistema de gestión de fruta congelada</p>
+    <p class="encabezado__usuario">Nombre Apellido — Rol</p>
+    <a class="boton-salir" href="index.html">Cerrar sesión</a>
+  </header>
+
+  <nav class="menu" aria-label="Menú principal">
+    <ul class="menu__lista" id="menu-principal"></ul>
+  </nav>
+
+  <main class="principal">
+    <h1 class="titulo">Historial de producción</h1>
+
+    <form class="filtros" id="formulario-historial-produccion" action="historial-produccion.html" method="get" novalidate>
+      <p class="campo">
+        <label class="campo__etiqueta" for="desde">Fecha desde</label>
+        <input class="campo__control" type="date" id="desde" name="desde" aria-describedby="error-desde">
+        <span class="campo__error" id="error-desde" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="hasta">Fecha hasta</label>
+        <input class="campo__control" type="date" id="hasta" name="hasta" aria-describedby="error-hasta">
+        <span class="campo__error" id="error-hasta" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="producto">Producto</label>
+        <select class="campo__control" id="producto" name="producto">
+          <option value="">Todos los productos</option>
+        </select>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="operario">Operario</label>
+        <select class="campo__control" id="operario" name="operario">
+          <option value="">Todos los operarios</option>
+        </select>
+      </p>
+
+      <p class="acciones-formulario">
+        <button class="boton boton--primario" type="submit">Filtrar</button>
+      </p>
+    </form>
+
+    <div class="tabla-contenedor" id="contenedor-historial-produccion">
+      <table class="tabla">
+        <caption class="tabla__titulo">Registros de producción</caption>
+        <thead>
+          <tr>
+            <th scope="col">Fecha</th>
+            <th scope="col">Producto</th>
+            <th scope="col">Cantidad</th>
+            <th scope="col">Observaciones</th>
+            <th scope="col">Operario</th>
+          </tr>
+        </thead>
+        <tbody id="cuerpo-historial-produccion"></tbody>
+      </table>
+    </div>
+
+    <p class="lista-vacia" id="historial-produccion-vacio" hidden>No hay registros de producción para los filtros seleccionados.</p>
+
+    <p class="ayuda">RF10 · HU-06</p>
+  </main>
+
+  <footer class="pie">
+    <p>La Granja — Sistema de gestión de fruta congelada. Datos de ejemplo.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

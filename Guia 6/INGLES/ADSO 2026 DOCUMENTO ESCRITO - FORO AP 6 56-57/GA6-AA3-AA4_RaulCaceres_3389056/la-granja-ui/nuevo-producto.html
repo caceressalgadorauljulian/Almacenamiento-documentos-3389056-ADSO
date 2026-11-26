@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nuevo producto — La Granja</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-pantalla="nuevo-producto">
+  <header class="encabezado">
+    <p class="encabezado__marca">La Granja — Sistema de gestión de fruta congelada</p>
+    <p class="encabezado__usuario">Nombre Apellido — Rol</p>
+    <a class="boton-salir" href="index.html">Cerrar sesión</a>
+  </header>
+
+  <nav class="menu" aria-label="Menú principal">
+    <ul class="menu__lista" id="menu-principal"></ul>
+  </nav>
+
+  <main class="principal">
+    <h1 class="titulo">Nuevo producto</h1>
+
+    <form class="formulario" id="formulario-nuevo-producto" action="inventario.html" method="get" novalidate>
+      <p class="campo">
+        <label class="campo__etiqueta" for="codigo">Código</label>
+        <input class="campo__control" type="text" id="codigo" name="codigo" placeholder="FR-006" aria-describedby="error-codigo">
+        <span class="campo__error" id="error-codigo" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="nombre">Nombre del producto</label>
+        <input class="campo__control" type="text" id="nombre" name="nombre" aria-describedby="error-nombre">
+        <span class="campo__error" id="error-nombre" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="categoria">Categoría</label>
+        <select class="campo__control" id="categoria" name="categoria" aria-describedby="error-categoria">
+          <option value="">Selecciona una categoría</option>
+          <option value="Fruta entera">Fruta entera</option>
+          <option value="Fruta trozada">Fruta trozada</option>
+          <option value="Pulpa">Pulpa</option>
+        </select>
+        <span class="campo__error" id="error-categoria" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="unidad">Unidad de medida</label>
+        <select class="campo__control" id="unidad" name="unidad" aria-describedby="error-unidad">
+          <option value="">Selecciona una unidad</option>
+          <option value="Kilos">Kilos</option>
+          <option value="Unidades">Unidades</option>
+        </select>
+        <span class="campo__error" id="error-unidad" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="precio">Precio unitario</label>
+        <input class="campo__control" type="number" id="precio" name="precio" min="0" step="0.01" aria-describedby="error-precio">
+        <span class="campo__error" id="error-precio" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="stock-minimo">Stock mínimo</label>
+        <input class="campo__control" type="number" id="stock-minimo" name="stock_minimo" min="0" step="1" aria-describedby="error-stock-minimo">
+        <span class="campo__error" id="error-stock-minimo" hidden></span>
+      </p>
+
+      <p class="acciones-formulario">
+        <button class="boton boton--primario" type="submit">Guardar producto</button>
+        <a class="boton boton--secundario" href="inventario.html">Cancelar</a>
+      </p>
+    </form>
+
+    <p class="ayuda">RF01 · HU-03</p>
+  </main>
+
+  <footer class="pie">
+    <p>La Granja — Sistema de gestión de fruta congelada. Datos de ejemplo.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

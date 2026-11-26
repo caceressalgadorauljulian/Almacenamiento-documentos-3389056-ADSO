@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nuevo cliente — La Granja</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-pantalla="nuevo-cliente">
+  <header class="encabezado">
+    <p class="encabezado__marca">La Granja — Sistema de gestión de fruta congelada</p>
+    <p class="encabezado__usuario">Nombre Apellido — Rol</p>
+    <a class="boton-salir" href="index.html">Cerrar sesión</a>
+  </header>
+
+  <nav class="menu" aria-label="Menú principal">
+    <ul class="menu__lista" id="menu-principal"></ul>
+  </nav>
+
+  <main class="principal">
+    <h1 class="titulo">Nuevo cliente</h1>
+
+    <form class="formulario" id="formulario-nuevo-cliente" action="clientes.html" method="get" novalidate>
+      <p class="campo">
+        <label class="campo__etiqueta" for="nombre">Nombre o razón social</label>
+        <input class="campo__control" type="text" id="nombre" name="nombre" placeholder="Comercial El Rosal" aria-describedby="error-nombre">
+        <span class="campo__error" id="error-nombre" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="documento">Documento</label>
+        <input class="campo__control" type="text" id="documento" name="documento" placeholder="900123456" aria-describedby="error-documento">
+        <span class="campo__error" id="error-documento" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="telefono">Teléfono</label>
+        <input class="campo__control" type="tel" id="telefono" name="telefono" placeholder="310 555 8899">
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="correo">Correo electrónico</label>
+        <input class="campo__control" type="email" id="correo" name="correo" placeholder="compras@elrosal.com" aria-describedby="error-correo">
+        <span class="campo__error" id="error-correo" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="direccion">Dirección</label>
+        <input class="campo__control" type="text" id="direccion" name="direccion" placeholder="Calle 45 # 12-30, Bogotá">
+      </p>
+
+      <p class="acciones-formulario">
+        <button class="boton boton--primario" type="submit">Guardar cliente</button>
+        <a class="boton boton--secundario" href="clientes.html">Cancelar</a>
+      </p>
+    </form>
+
+    <p class="ayuda">RF07 · HU-07</p>
+  </main>
+
+  <footer class="pie">
+    <p>La Granja — Sistema de gestión de fruta congelada. Datos de ejemplo.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

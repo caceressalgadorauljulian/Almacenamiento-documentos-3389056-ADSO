@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guía de estilos — La Granja</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="encabezado">
+    <p class="encabezado__marca">La Granja — Guía de estilos</p>
+    <p class="encabezado__usuario">Laura Gómez — Administradora</p>
+    <a class="boton-salir" href="panel.html">Cerrar sesión</a>
+  </header>
+
+  <nav class="menu" aria-label="Secciones de la guía">
+    <ul class="menu__lista">
+      <li><a class="menu__enlace menu__enlace--activo" href="#estructura" aria-current="page">Estructura</a></li>
+      <li><a class="menu__enlace" href="#formularios">Formularios</a></li>
+      <li><a class="menu__enlace" href="#datos">Datos</a></li>
+      <li><a class="menu__enlace" href="#avisos">Avisos</a></li>
+    </ul>
+  </nav>
+
+  <main class="principal">
+    <h1 class="titulo">Guía de estilos</h1>
+    <p class="ayuda">
+      Cada componente se muestra con su nombre y la clase que lo define en
+      <code>styles.css</code>.
+    </p>
+
+    <section id="estructura">
+      <h2>Estructura de la pantalla</h2>
+      <p class="ayuda">El encabezado, el menú, el contenido y el pie de esta página son los componentes reales.</p>
+
+      <h3>Encabezado de aplicación — <code>.encabezado</code></h3>
+      <header class="encabezado">
+        <p class="encabezado__marca">La Granja — Sistema de gestión de fruta congelada</p>
+        <p class="encabezado__usuario">Carlos Ruiz — Encargado de bodega</p>
+        <a class="boton-salir" href="index.html">Cerrar sesión</a>
+      </header>
+
+      <h3>Menú de navegación — <code>.menu</code>, <code>.menu__enlace</code>, <code>.menu__enlace--activo</code></h3>
+      <nav class="menu" aria-label="Ejemplo de menú">
+        <ul class="menu__lista">
+          <li><a class="menu__enlace" href="panel.html">Panel</a></li>
+          <li><a class="menu__enlace menu__enlace--activo" href="inventario.html" aria-current="page">Inventario</a></li>
+          <li><a class="menu__enlace" href="movimiento.html">Registrar movimiento</a></li>
+        </ul>
+      </nav>
+
+      <h3>Contenido principal — <code>.principal</code></h3>
+      <p class="ayuda">Es el <code>main</code> de cada pantalla: ancho máximo, relleno y separación entre bloques.</p>
+
+      <h3>Título de pantalla — <code>.titulo</code></h3>
+      <h2 class="titulo">Inventario</h2>
+
+      <h3>Texto de ayuda — <code>.ayuda</code></h3>
+      <p class="ayuda">Los errores de validación aparecen junto a cada campo, no en alertas.</p>
+
+      <h3>Enlace de texto — <code>.enlace</code></h3>
+      <p><a class="enlace" href="nuevo-producto.html">Nuevo producto</a></p>
+
+      <h3>Pie de página — <code>.pie</code></h3>
+      <footer class="pie">
+        <p>La Granja — Sistema de gestión de fruta congelada. Datos de ejemplo.</p>
+      </footer>
+    </section>
+
+    <section id="formularios">
+      <h2>Formularios</h2>
+
+      <h3>Formulario — <code>.formulario</code></h3>
+      <form class="formulario" action="componentes.html" method="get">
+        <h4>Nuevo producto</h4>
+
+        <p class="mensaje mensaje--error" role="alert">
+          Revisa los campos marcados: hay 1 error.
+        </p>
+
+        <p class="campo">
+          <label class="campo__etiqueta" for="demo-codigo">Código</label>
+          <input class="campo__control" type="text" id="demo-codigo" name="codigo" value="FR-006">
+        </p>
+
+        <p class="campo">
+          <label class="campo__etiqueta" for="demo-nombre">Nombre del producto</label>
+          <input class="campo__control" type="text" id="demo-nombre" name="nombre" value="Fresa congelada IQF">
+        </p>
+
+        <p class="campo">
+          <label class="campo__etiqueta" for="demo-precio">Precio unitario</label>
+          <input class="campo__control" type="number" id="demo-precio" name="precio" value="0" aria-invalid="true">
+          <span class="campo__error">El precio unitario debe ser un número mayor que 0</span>
+        </p>
+
+        <fieldset class="grupo-campos">
+          <legend class="grupo-campos__titulo">Inventario</legend>
+          <p class="campo">
+            <label class="campo__etiqueta" for="demo-stock">Stock mínimo</label>
+            <input class="campo__control" type="number" id="demo-stock" name="stock_minimo" value="40">
+          </p>
+          <p class="campo">
+            <label class="campo__etiqueta" for="demo-observaciones">Observaciones</label>
+            <textarea class="campo__control" id="demo-observaciones" name="observaciones" rows="3"></textarea>
+          </p>
+        </fieldset>
+
+        <p class="acciones-formulario">
+          <button class="boton boton--primario" type="submit">Guardar producto</button>
+          <a class="boton boton--secundario" href="inventario.html">Cancelar</a>
+        </p>
+      </form>
+
+      <h3>Mensaje sobre el formulario — <code>.mensaje--exito</code>, <code>.mensaje--error</code></h3>
+      <p class="mensaje mensaje--exito" role="status">Producción registrada</p>
+      <p class="mensaje mensaje--error" role="alert">Correo o contraseña incorrectos</p>
+
+      <h3>Mensaje de lista vacía — <code>.lista-vacia</code></h3>
+      <p class="lista-vacia">No hay ventas registradas en el período seleccionado.</p>
+
+      <h3>Botón primario y botón secundario — <code>.boton--primario</code>, <code>.boton--secundario</code></h3>
+      <p class="acciones-formulario">
+        <button class="boton boton--primario" type="button">Guardar movimiento</button>
+        <button class="boton boton--secundario" type="button">Exportar a PDF</button>
+      </p>
+
+      <h3>Campo normal y campo con error — <code>.campo</code>, <code>.campo__error</code></h3>
+      <form class="formulario" action="componentes.html" method="get">
+        <p class="campo">
+          <label class="campo__etiqueta" for="demo-producto-ok">Producto</label>
+          <select class="campo__control" id="demo-producto-ok" name="producto_ok">
+            <option value="">Selecciona un producto</option>
+            <option value="FR-001">FR-001 — Fresa congelada IQF</option>
+            <option value="MN-002">MN-002 — Mango congelado en cubos</option>
+          </select>
+        </p>
+
+        <p class="campo">
+          <label class="campo__etiqueta" for="demo-cantidad-error">Cantidad</label>
+          <input class="campo__control" type="number" id="demo-cantidad-error" name="cantidad_error" value="0" aria-invalid="true" aria-describedby="demo-error-cantidad">
+          <span class="campo__error" id="demo-error-cantidad">La cantidad debe ser mayor que 0</span>
+        </p>
+
+        <p class="acciones-formulario">
+          <button class="boton boton--primario" type="submit">Guardar movimiento</button>
+        </p>
+      </form>
+
+      <h3>Línea de producto de una venta — <code>.linea-producto</code></h3>
+      <form class="formulario" action="componentes.html" method="get">
+        <fieldset class="linea-producto">
+          <legend class="linea-producto__titulo">Producto 1</legend>
+          <p class="campo">
+            <label class="campo__etiqueta" for="demo-linea-producto">Producto</label>
+            <select class="campo__control" id="demo-linea-producto" name="producto_1">
+              <option value="">Selecciona un producto</option>
+              <option value="FR-001">FR-001 — Fresa congelada IQF</option>
+              <option value="MN-002">MN-002 — Mango congelado en cubos</option>
+            </select>
+          </p>
+          <p class="campo">
+            <label class="campo__etiqueta" for="demo-linea-cantidad">Cantidad</label>
+            <input class="campo__control" type="number" id="demo-linea-cantidad" name="cantidad_1" min="1" value="10">
+          </p>
+          <p class="campo">
+            <label class="campo__etiqueta" for="demo-linea-precio">Precio unitario</label>
+            <input class="campo__control" type="text" id="demo-linea-precio" name="precio_1" value="$ 8.500" readonly>
+          </p>
+          <p class="campo">
+            <span class="campo__etiqueta">Subtotal</span>
+            <span class="linea-producto__subtotal">$ 85.000</span>
+          </p>
+          <p class="acciones-formulario">
+            <button class="boton boton--secundario" type="button">Quitar</button>
+          </p>
+        </fieldset>
+      </form>
+
+      <h3>Bloque de resumen — <code>.resumen</code></h3>
+      <dl class="resumen">
+        <div class="resumen__fila">
+          <dt class="resumen__etiqueta">Subtotal</dt>
+          <dd class="resumen__valor">$ 140.000</dd>
+        </div>
+        <div class="resumen__fila">
+          <dt class="resumen__etiqueta">Impuesto (si aplica)</dt>
+          <dd class="resumen__valor">$ 26.600</dd>
+        </div>
+        <div class="resumen__fila resumen__fila--total">
+          <dt class="resumen__etiqueta">Total</dt>
+          <dd class="resumen__valor">$ 166.600</dd>
+        </div>
+      </dl>
+
+      <h3>Caja de filtros — <code>.filtros</code></h3>
+      <form class="filtros" action="componentes.html" method="get">
+        <p class="campo">
+          <label class="campo__etiqueta" for="demo-desde">Fecha desde</label>
+          <input class="campo__control" type="date" id="demo-desde" name="desde" value="2026-11-01">
+        </p>
+        <p class="campo">
+          <label class="campo__etiqueta" for="demo-hasta">Fecha hasta</label>
+          <input class="campo__control" type="date" id="demo-hasta" name="hasta" value="2026-11-19">
+        </p>
+        <p class="acciones-formulario">
+          <button class="boton boton--primario" type="submit">Aplicar filtros</button>
+        </p>
+      </form>
+
+      <h3>Campo de búsqueda — <code>.buscador</code></h3>
+      <form class="buscador" action="componentes.html" method="get" role="search">
+        <p class="campo buscador__campo">
+          <label class="campo__etiqueta" for="demo-buscador">Buscar por nombre o código</label>
+          <input class="campo__control" type="search" id="demo-buscador" name="buscar" placeholder="FR-001 o Fresa">
+        </p>
+        <p class="acciones-formulario">
+          <button class="boton boton--primario" type="submit">Buscar</button>
+        </p>
+      </form>
+
+      <h3>Diálogo de confirmación — <code>.dialogo</code></h3>
+      <dialog class="dialogo" open aria-labelledby="demo-dialogo-titulo">
+        <h2 class="dialogo__titulo" id="demo-dialogo-titulo">Desactivar usuario</h2>
+        <p class="dialogo__texto">
+          ¿Seguro que quieres desactivar a Carlos Ruiz? No podrá iniciar sesión
+          hasta que lo reactives.
+        </p>
+        <div class="dialogo__acciones">
+          <button class="boton boton--secundario" type="button">Cancelar</button>
+          <button class="boton boton--primario" type="button">Confirmar</button>
+        </div>
+      </dialog>
+    </section>
+
+    <section id="datos">
+      <h2>Datos</h2>
+
+      <h3>Tabla de datos y contenedor — <code>.tabla-contenedor</code>, <code>.tabla</code></h3>
+      <div class="tabla-contenedor">
+        <table class="tabla">
+          <caption class="tabla__titulo">Productos en inventario</caption>
+          <thead>
+            <tr>
+              <th scope="col">Código</th>
+              <th scope="col">Producto</th>
+              <th scope="col">Stock actual</th>
+              <th scope="col">Stock mínimo</th>
+              <th scope="col">Estado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>FR-001</td>
+              <td>Fresa congelada IQF</td>
+              <td>120</td>
+              <td>40</td>
+              <td><span class="estado estado--disponible">Disponible</span></td>
+            </tr>
+            <tr>
+              <td>MN-002</td>
+              <td>Mango congelado en cubos</td>
+              <td>35</td>
+              <td>50</td>
+              <td><span class="estado estado--bajo">Stock bajo</span></td>
+            </tr>
+            <tr>
+              <td>AR-004</td>
+              <td>Arándano congelado</td>
+              <td>18</td>
+              <td>25</td>
+              <td><span class="estado estado--bajo">Stock bajo</span></td>
+            </tr>
+          </tbody>
+          <tfoot class="tabla__pie">
+            <tr>
+              <th scope="row" colspan="2">Productos con stock bajo</th>
+              <td colspan="3">2</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+
+      <h3>Etiqueta de estado — <code>.estado--disponible</code>, <code>.estado--bajo</code>, <code>.estado--activo</code>, <code>.estado--inactivo</code></h3>
+      <p>
+        <span class="estado estado--disponible">Disponible</span>
+        <span class="estado estado--bajo">Stock bajo</span>
+        <span class="estado estado--activo">Activo</span>
+        <span class="estado estado--inactivo">Inactivo</span>
+      </p>
+
+      <h3>Tarjeta de módulo — <code>.tarjeta</code></h3>
+      <section class="tarjeta">
+        <h4 class="tarjeta__titulo">Encargado de bodega</h4>
+        <ul class="tarjeta__lista">
+          <li><a href="inventario.html">Inventario</a></li>
+          <li><a href="nuevo-producto.html">Nuevo producto</a></li>
+          <li><a href="movimiento.html">Movimiento de inventario</a></li>
+        </ul>
+      </section>
+    </section>
+
+    <section id="avisos">
+      <h2>Accesibilidad</h2>
+      <p class="ayuda">
+        Todos los campos tienen <code>label</code> con <code>for</code> y control con su
+        <code>id</code>. El foco se marca con un contorno visible al navegar con teclado y
+        los botones mantienen un tamaño táctil mínimo de 44 px.
+      </p>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>La Granja — Sistema de gestión de fruta congelada. Datos de ejemplo.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

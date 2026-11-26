@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nueva venta — La Granja</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-pantalla="nueva-venta">
+  <header class="encabezado">
+    <p class="encabezado__marca">La Granja — Sistema de gestión de fruta congelada</p>
+    <p class="encabezado__usuario">Nombre Apellido — Rol</p>
+    <a class="boton-salir" href="index.html">Cerrar sesión</a>
+  </header>
+
+  <nav class="menu" aria-label="Menú principal">
+    <ul class="menu__lista" id="menu-principal"></ul>
+  </nav>
+
+  <main class="principal">
+    <h1 class="titulo">Nueva venta</h1>
+
+    <p class="mensaje mensaje--exito" id="mensaje-venta" role="status" hidden></p>
+
+    <form class="formulario" id="formulario-venta" action="nueva-venta.html" method="get" novalidate>
+      <p class="campo">
+        <label class="campo__etiqueta" for="cliente">Cliente</label>
+        <select class="campo__control" id="cliente" name="cliente" aria-describedby="error-cliente">
+          <option value="">Selecciona un cliente</option>
+        </select>
+        <span class="campo__error" id="error-cliente" hidden></span>
+      </p>
+
+      <div id="lineas-venta" role="group" aria-label="Productos de la venta" aria-describedby="error-lineas-venta"></div>
+
+      <span class="campo__error" id="error-lineas-venta" hidden></span>
+
+      <p class="acciones-formulario">
+        <button class="boton boton--secundario" type="button" id="agregar-producto">Agregar producto</button>
+      </p>
+
+      <dl class="resumen">
+        <div class="resumen__fila">
+          <dt class="resumen__etiqueta">Subtotal</dt>
+          <dd class="resumen__valor" id="resumen-subtotal">$ 0</dd>
+        </div>
+        <div class="resumen__fila">
+          <dt class="resumen__etiqueta">Impuesto (si aplica)</dt>
+          <dd class="resumen__valor" id="resumen-impuesto">$ 0</dd>
+        </div>
+        <div class="resumen__fila resumen__fila--total">
+          <dt class="resumen__etiqueta">Total</dt>
+          <dd class="resumen__valor" id="resumen-total">$ 0</dd>
+        </div>
+      </dl>
+
+      <p class="acciones-formulario">
+        <button class="boton boton--primario" type="submit">Confirmar venta</button>
+        <a class="boton boton--secundario" href="clientes.html">Cancelar</a>
+      </p>
+    </form>
+
+    <p class="ayuda">Los subtotales y el total se calculan automáticamente. Al confirmar, el stock se descuenta y se genera el comprobante.</p>
+    <p class="ayuda">RF04, RF05, RF06 · HU-08</p>
+  </main>
+
+  <footer class="pie">
+    <p>La Granja — Sistema de gestión de fruta congelada. Datos de ejemplo.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

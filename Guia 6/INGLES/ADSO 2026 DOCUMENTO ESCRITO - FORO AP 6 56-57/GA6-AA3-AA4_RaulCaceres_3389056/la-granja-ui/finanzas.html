@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ingresos y egresos — La Granja</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-pantalla="finanzas">
+  <header class="encabezado">
+    <p class="encabezado__marca">La Granja — Sistema de gestión de fruta congelada</p>
+    <p class="encabezado__usuario">Nombre Apellido — Rol</p>
+    <a class="boton-salir" href="index.html">Cerrar sesión</a>
+  </header>
+
+  <nav class="menu" aria-label="Menú principal">
+    <ul class="menu__lista" id="menu-principal"></ul>
+  </nav>
+
+  <main class="principal">
+    <h1 class="titulo">Ingresos y egresos</h1>
+
+    <p class="mensaje mensaje--exito" id="mensaje-finanzas" role="status" hidden></p>
+
+    <form class="formulario" id="formulario-finanza" action="finanzas.html" method="get" novalidate>
+      <p class="campo">
+        <label class="campo__etiqueta" for="categoria">Categoría</label>
+        <select class="campo__control" id="categoria" name="categoria" aria-describedby="tipo-finanza error-categoria">
+          <option value="">Selecciona una categoría</option>
+          <option value="venta">Venta (ingreso)</option>
+          <option value="domicilio">Domicilio (ingreso)</option>
+          <option value="compra-insumos">Compra de insumos (egreso)</option>
+          <option value="pago-servicios">Pago de servicios (egreso)</option>
+        </select>
+        <span class="ayuda" id="tipo-finanza" hidden></span>
+        <span class="campo__error" id="error-categoria" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="monto">Monto (mayor que 0)</label>
+        <input class="campo__control" type="number" id="monto" name="monto" min="0.01" step="0.01" aria-describedby="error-monto">
+        <span class="campo__error" id="error-monto" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="fecha">Fecha</label>
+        <input class="campo__control" type="date" id="fecha" name="fecha" aria-describedby="error-fecha">
+        <span class="campo__error" id="error-fecha" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="medio-pago">Medio de pago</label>
+        <select class="campo__control" id="medio-pago" name="medio_pago" aria-describedby="error-medio-pago">
+          <option value="">Selecciona el medio de pago</option>
+          <option value="efectivo">Efectivo</option>
+          <option value="bancario">Bancario</option>
+        </select>
+        <span class="campo__error" id="error-medio-pago" hidden></span>
+      </p>
+
+      <p class="acciones-formulario">
+        <button class="boton boton--primario" type="submit">Registrar movimiento</button>
+      </p>
+    </form>
+
+    <form class="filtros" id="formulario-filtros-finanzas" action="finanzas.html" method="get" novalidate>
+      <p class="campo">
+        <label class="campo__etiqueta" for="desde">Fecha desde</label>
+        <input class="campo__control" type="date" id="desde" name="desde" aria-describedby="error-desde">
+        <span class="campo__error" id="error-desde" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="hasta">Fecha hasta</label>
+        <input class="campo__control" type="date" id="hasta" name="hasta" aria-describedby="error-desde">
+      </p>
+
+      <p class="acciones-formulario">
+        <button class="boton boton--primario" type="submit">Filtrar movimientos</button>
+      </p>
+    </form>
+
+    <div class="tabla-contenedor" id="contenedor-finanzas">
+      <table class="tabla">
+        <caption class="tabla__titulo">Movimientos del período</caption>
+        <thead>
+          <tr>
+            <th scope="col">Fecha</th>
+            <th scope="col">Categoría</th>
+            <th scope="col">Tipo</th>
+            <th scope="col">Medio de pago</th>
+            <th scope="col">Monto</th>
+          </tr>
+        </thead>
+        <tbody id="cuerpo-finanzas"></tbody>
+      </table>
+    </div>
+
+    <p class="lista-vacia" id="finanzas-vacio" hidden>No hay movimientos en el período seleccionado.</p>
+
+    <h2 class="grupo-campos__titulo">Balance del período</h2>
+
+    <dl class="resumen">
+      <div class="resumen__fila">
+        <dt class="resumen__etiqueta">Total ingresos</dt>
+        <dd class="resumen__valor" id="total-ingresos">$ 0</dd>
+      </div>
+      <div class="resumen__fila">
+        <dt class="resumen__etiqueta">Total egresos</dt>
+        <dd class="resumen__valor" id="total-egresos">$ 0</dd>
+      </div>
+      <div class="resumen__fila resumen__fila--total">
+        <dt class="resumen__etiqueta">Balance</dt>
+        <dd class="resumen__valor" id="balance-finanzas">$ 0</dd>
+      </div>
+    </dl>
+
+    <p class="ayuda">Las categorías son predefinidas y definen si el movimiento es ingreso o egreso.</p>
+    <p class="ayuda">RF16, RF17, RF18 · HU-12</p>
+  </main>
+
+  <footer class="pie">
+    <p>La Granja — Sistema de gestión de fruta congelada. Datos de ejemplo.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

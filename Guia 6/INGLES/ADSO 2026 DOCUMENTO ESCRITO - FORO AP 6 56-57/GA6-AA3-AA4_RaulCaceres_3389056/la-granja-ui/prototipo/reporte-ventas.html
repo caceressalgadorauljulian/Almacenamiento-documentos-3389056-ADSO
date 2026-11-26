@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reporte de ventas — La Granja</title>
+</head>
+<body>
+  <header>
+    <p><strong>La Granja</strong> — Sistema de gestión de fruta congelada</p>
+    <p>Patricia Salas — Gerente</p>
+    <p><a href="index.html">Cerrar sesión</a></p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="panel.html">Panel</a></li>
+      <li><a href="reporte-ventas.html">Reporte de ventas</a></li>
+      <li><a href="reporte-inventario.html">Reporte de inventario</a></li>
+      <li><a href="finanzas.html">Ingresos y egresos</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Reporte de ventas</h1>
+
+    <form action="reporte-ventas.html" method="get">
+      <p>
+        <label for="desde">Fecha desde</label><br>
+        <input type="date" id="desde" name="desde" value="2026-11-01">
+      </p>
+      <p>
+        <label for="hasta">Fecha hasta</label><br>
+        <input type="date" id="hasta" name="hasta" value="2026-11-19">
+      </p>
+      <p>
+        <label for="vendedor">Vendedor (opcional)</label><br>
+        <select id="vendedor" name="vendedor">
+          <option value="">Todos los vendedores</option>
+          <option value="andres">Andrés Molina</option>
+          <option value="diego">Diego Peña</option>
+        </select>
+      </p>
+      <p>
+        <button type="submit">Aplicar filtros</button>
+      </p>
+    </form>
+
+    <table>
+      <caption>Ventas del período</caption>
+      <thead>
+        <tr>
+          <th scope="col">Fecha</th>
+          <th scope="col">Cliente</th>
+          <th scope="col">Vendedor</th>
+          <th scope="col">Total</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>18/11/2026</td>
+          <td>Comercial El Rosal</td>
+          <td>Andrés Molina</td>
+          <td>$ 425.000</td>
+        </tr>
+        <tr>
+          <td>17/11/2026</td>
+          <td>Heladería Polar</td>
+          <td>Andrés Molina</td>
+          <td>$ 268.400</td>
+        </tr>
+        <tr>
+          <td>15/11/2026</td>
+          <td>Distribuidora La Cosecha</td>
+          <td>Diego Peña</td>
+          <td>$ 512.900</td>
+        </tr>
+        <tr>
+          <td>12/11/2026</td>
+          <td>Comercial El Rosal</td>
+          <td>Andrés Molina</td>
+          <td>$ 218.500</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <th scope="row" colspan="3">Total del período</th>
+          <td>$ 1.424.800</td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <p>
+      <button type="button">Exportar a PDF</button>
+    </p>
+    <p>Abre el diálogo de impresión del navegador para guardar el reporte como PDF.</p>
+  </main>
+</body>
+</html>

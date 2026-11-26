@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nuevo cliente — La Granja</title>
+</head>
+<body>
+  <header>
+    <p><strong>La Granja</strong> — Sistema de gestión de fruta congelada</p>
+    <p>Andrés Molina — Vendedor</p>
+    <p><a href="index.html">Cerrar sesión</a></p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="panel.html">Panel</a></li>
+      <li><a href="clientes.html">Clientes</a></li>
+      <li><a href="nuevo-cliente.html">Nuevo cliente</a></li>
+      <li><a href="nueva-venta.html">Nueva venta</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Nuevo cliente</h1>
+
+    <form action="clientes.html" method="get">
+      <p>
+        <label for="nombre">Nombre o razón social (obligatorio)</label><br>
+        <input type="text" id="nombre" name="nombre" placeholder="Comercial El Rosal">
+      </p>
+      <p>
+        <label for="documento">Documento (obligatorio)</label><br>
+        <input type="text" id="documento" name="documento" placeholder="900123456">
+      </p>
+      <p>
+        <label for="telefono">Teléfono</label><br>
+        <input type="tel" id="telefono" name="telefono" placeholder="310 555 8899">
+      </p>
+      <p>
+        <label for="correo">Correo electrónico</label><br>
+        <input type="email" id="correo" name="correo" placeholder="compras@elrosal.com">
+      </p>
+      <p>
+        <label for="direccion">Dirección</label><br>
+        <input type="text" id="direccion" name="direccion" placeholder="Calle 45 # 12-30, Bogotá">
+      </p>
+      <p>
+        <button type="submit">Guardar cliente</button>
+        <a href="clientes.html">Cancelar</a>
+      </p>
+    </form>
+  </main>
+</body>
+</html>

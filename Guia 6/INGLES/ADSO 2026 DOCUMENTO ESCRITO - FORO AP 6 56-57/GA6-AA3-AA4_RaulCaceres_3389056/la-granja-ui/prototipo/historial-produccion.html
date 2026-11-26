@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Historial de producción — La Granja</title>
+</head>
+<body>
+  <header>
+    <p><strong>La Granja</strong> — Sistema de gestión de fruta congelada</p>
+    <p>Marta Díaz — Operaria</p>
+    <p><a href="index.html">Cerrar sesión</a></p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="panel.html">Panel</a></li>
+      <li><a href="produccion.html">Registrar producción</a></li>
+      <li><a href="historial-produccion.html">Historial de producción</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Historial de producción</h1>
+
+    <form action="historial-produccion.html" method="get">
+      <p>
+        <label for="desde">Fecha desde</label><br>
+        <input type="date" id="desde" name="desde" value="2026-11-01">
+      </p>
+      <p>
+        <label for="hasta">Fecha hasta</label><br>
+        <input type="date" id="hasta" name="hasta" value="2026-11-19">
+      </p>
+      <p>
+        <label for="producto">Producto</label><br>
+        <select id="producto" name="producto">
+          <option value="">Todos los productos</option>
+          <option value="FR-001">FR-001 — Fresa congelada IQF</option>
+          <option value="MN-002">MN-002 — Mango congelado en cubos</option>
+          <option value="PL-003">PL-003 — Pulpa de mora</option>
+        </select>
+      </p>
+      <p>
+        <label for="operario">Operario</label><br>
+        <select id="operario" name="operario">
+          <option value="">Todos los operarios</option>
+          <option value="marta">Marta Díaz</option>
+          <option value="julian">Julián Rojas</option>
+        </select>
+      </p>
+      <p>
+        <button type="submit">Filtrar</button>
+      </p>
+    </form>
+
+    <table>
+      <caption>Registros de producción</caption>
+      <thead>
+        <tr>
+          <th scope="col">Fecha</th>
+          <th scope="col">Producto</th>
+          <th scope="col">Cantidad</th>
+          <th scope="col">Observaciones</th>
+          <th scope="col">Operario</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>19/11/2026</td>
+          <td>Fresa congelada IQF</td>
+          <td>30 kg</td>
+          <td>Lote 214</td>
+          <td>Marta Díaz</td>
+        </tr>
+        <tr>
+          <td>18/11/2026</td>
+          <td>Pulpa de mora</td>
+          <td>25 kg</td>
+          <td>Sin novedad</td>
+          <td>Marta Díaz</td>
+        </tr>
+        <tr>
+          <td>17/11/2026</td>
+          <td>Mango congelado en cubos</td>
+          <td>18 kg</td>
+          <td>Lote 212</td>
+          <td>Julián Rojas</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio de sesión — La Granja</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-pantalla="index">
+  <header class="encabezado">
+    <p class="encabezado__marca">La Granja — Sistema de gestión de fruta congelada</p>
+  </header>
+
+  <main class="principal">
+    <h1 class="titulo">Inicio de sesión</h1>
+    <p class="ayuda">Ingresa con el correo y la contraseña que te asignó el administrador.</p>
+
+    <form class="formulario" id="formulario-sesion" action="panel.html" method="get" novalidate>
+      <p class="mensaje mensaje--error" id="mensaje-sesion" role="alert" hidden></p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="correo">Correo electrónico</label>
+        <input class="campo__control" type="email" id="correo" name="correo" autocomplete="username" aria-describedby="error-correo">
+        <span class="campo__error" id="error-correo" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="contrasena">Contraseña</label>
+        <input class="campo__control" type="password" id="contrasena" name="contrasena" autocomplete="current-password" aria-describedby="error-contrasena">
+        <span class="campo__error" id="error-contrasena" hidden></span>
+      </p>
+
+      <p class="acciones-formulario">
+        <button class="boton boton--primario" type="submit">Ingresar</button>
+      </p>
+    </form>
+
+    <p class="ayuda">¿Tu usuario fue desactivado? Contacta al administrador del sistema.</p>
+    <p class="ayuda">RF13 · HU-02</p>
+  </main>
+
+  <footer class="pie">
+    <p>La Granja — Sistema de gestión de fruta congelada. Datos de ejemplo.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

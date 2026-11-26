@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nueva venta — La Granja</title>
+</head>
+<body>
+  <header>
+    <p><strong>La Granja</strong> — Sistema de gestión de fruta congelada</p>
+    <p>Andrés Molina — Vendedor</p>
+    <p><a href="index.html">Cerrar sesión</a></p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="panel.html">Panel</a></li>
+      <li><a href="clientes.html">Clientes</a></li>
+      <li><a href="nuevo-cliente.html">Nuevo cliente</a></li>
+      <li><a href="nueva-venta.html">Nueva venta</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Nueva venta</h1>
+
+    <form action="clientes.html" method="get">
+      <p>
+        <label for="cliente">Cliente (obligatorio)</label><br>
+        <select id="cliente" name="cliente">
+          <option value="">Selecciona un cliente</option>
+          <option value="900123456">Comercial El Rosal — 900123456</option>
+          <option value="901555222">Distribuidora La Cosecha — 901555222</option>
+          <option value="52458963">Heladería Polar — 52458963</option>
+          <option value="1020334556">Mercado Central — 1020334556</option>
+        </select>
+      </p>
+
+      <fieldset>
+        <legend>Producto 1</legend>
+        <p>
+          <label for="producto-1">Producto</label><br>
+          <select id="producto-1" name="producto_1">
+            <option value="">Selecciona un producto</option>
+            <option value="FR-001">FR-001 — Fresa congelada IQF</option>
+            <option value="MN-002">MN-002 — Mango congelado en cubos</option>
+            <option value="PL-003">PL-003 — Pulpa de mora</option>
+            <option value="AR-004">AR-004 — Arándano congelado</option>
+            <option value="PI-005">PI-005 — Piña congelada en rodajas</option>
+          </select>
+        </p>
+        <p>
+          <label for="cantidad-1">Cantidad</label><br>
+          <input type="number" id="cantidad-1" name="cantidad_1" min="1" value="10">
+        </p>
+        <p>
+          <label for="precio-1">Precio unitario</label><br>
+          <input type="text" id="precio-1" name="precio_1" value="$ 8.500" readonly>
+        </p>
+        <p>Subtotal: $ 85.000</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Producto 2</legend>
+        <p>
+          <label for="producto-2">Producto</label><br>
+          <select id="producto-2" name="producto_2">
+            <option value="">Selecciona un producto</option>
+            <option value="FR-001">FR-001 — Fresa congelada IQF</option>
+            <option value="MN-002">MN-002 — Mango congelado en cubos</option>
+            <option value="PL-003">PL-003 — Pulpa de mora</option>
+            <option value="AR-004">AR-004 — Arándano congelado</option>
+            <option value="PI-005">PI-005 — Piña congelada en rodajas</option>
+          </select>
+        </p>
+        <p>
+          <label for="cantidad-2">Cantidad</label><br>
+          <input type="number" id="cantidad-2" name="cantidad_2" min="1" value="5">
+        </p>
+        <p>
+          <label for="precio-2">Precio unitario</label><br>
+          <input type="text" id="precio-2" name="precio_2" value="$ 11.000" readonly>
+        </p>
+        <p>Subtotal: $ 55.000</p>
+      </fieldset>
+
+      <table>
+        <caption>Resumen de la venta</caption>
+        <tbody>
+          <tr>
+            <th scope="row">Subtotal</th>
+            <td>$ 140.000</td>
+          </tr>
+          <tr>
+            <th scope="row">IVA (19%)</th>
+            <td>$ 26.600</td>
+          </tr>
+          <tr>
+            <th scope="row">Total</th>
+            <td>$ 166.600</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>
+        <button type="submit">Confirmar venta</button>
+        <a href="clientes.html">Cancelar</a>
+      </p>
+    </form>
+
+    <p>Los subtotales y el total se calculan automáticamente. Al confirmar, el stock se descuenta y se genera el comprobante.</p>
+  </main>
+</body>
+</html>

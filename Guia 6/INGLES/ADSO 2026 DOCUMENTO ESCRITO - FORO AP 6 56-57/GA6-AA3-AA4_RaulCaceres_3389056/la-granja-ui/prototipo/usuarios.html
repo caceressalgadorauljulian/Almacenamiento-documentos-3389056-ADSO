@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Usuarios — La Granja</title>
+</head>
+<body>
+  <header>
+    <p><strong>La Granja</strong> — Sistema de gestión de fruta congelada</p>
+    <p>Laura Gómez — Administradora</p>
+    <p><a href="index.html">Cerrar sesión</a></p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="panel.html">Panel</a></li>
+      <li><a href="usuarios.html">Usuarios</a></li>
+      <li><a href="nuevo-usuario.html">Nuevo usuario</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Usuarios</h1>
+    <p><a href="nuevo-usuario.html">Nuevo usuario</a></p>
+
+    <table>
+      <caption>Usuarios registrados</caption>
+      <thead>
+        <tr>
+          <th scope="col">Nombre</th>
+          <th scope="col">Correo</th>
+          <th scope="col">Rol</th>
+          <th scope="col">Estado</th>
+          <th scope="col">Acciones</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Laura Gómez</td>
+          <td>laura.gomez@lagranja.com</td>
+          <td>Administrador</td>
+          <td>Activo</td>
+          <td>
+            <button type="button">Cambiar rol</button>
+            <button type="button">Desactivar</button>
+            <em>No puedes desactivar tu propia cuenta.</em>
+          </td>
+        </tr>
+        <tr>
+          <td>Carlos Ruiz</td>
+          <td>carlos.ruiz@lagranja.com</td>
+          <td>Encargado de bodega</td>
+          <td>Activo</td>
+          <td>
+            <button type="button">Cambiar rol</button>
+            <button type="button">Desactivar</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Marta Díaz</td>
+          <td>marta.diaz@lagranja.com</td>
+          <td>Operario</td>
+          <td>Activo</td>
+          <td>
+            <button type="button">Cambiar rol</button>
+            <button type="button">Desactivar</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Andrés Molina</td>
+          <td>andres.molina@lagranja.com</td>
+          <td>Vendedor</td>
+          <td>Activo</td>
+          <td>
+            <button type="button">Cambiar rol</button>
+            <button type="button">Desactivar</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Diego Peña</td>
+          <td>diego.pena@lagranja.com</td>
+          <td>Vendedor</td>
+          <td>Inactivo</td>
+          <td>
+            <button type="button">Cambiar rol</button>
+            <button type="button">Reactivar</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>Los usuarios no se eliminan: se desactivan. Cada acción pide confirmación con el nombre del usuario.</p>
+  </main>
+</body>
+</html>

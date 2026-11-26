@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registrar producción — La Granja</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-pantalla="produccion">
+  <header class="encabezado">
+    <p class="encabezado__marca">La Granja — Sistema de gestión de fruta congelada</p>
+    <p class="encabezado__usuario">Nombre Apellido — Rol</p>
+    <a class="boton-salir" href="index.html">Cerrar sesión</a>
+  </header>
+
+  <nav class="menu" aria-label="Menú principal">
+    <ul class="menu__lista" id="menu-principal"></ul>
+  </nav>
+
+  <main class="principal">
+    <h1 class="titulo">Registrar producción</h1>
+
+    <p class="mensaje mensaje--exito" id="mensaje-produccion" role="status" hidden></p>
+
+    <form class="formulario" id="formulario-produccion" action="produccion.html" method="get" novalidate>
+      <p class="campo">
+        <label class="campo__etiqueta" for="producto">Producto</label>
+        <select class="campo__control" id="producto" name="producto" aria-describedby="error-producto">
+          <option value="">Selecciona un producto</option>
+        </select>
+        <span class="campo__error" id="error-producto" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="cantidad">Cantidad (mayor que 0)</label>
+        <input class="campo__control" type="number" id="cantidad" name="cantidad" min="1" step="1" aria-describedby="error-cantidad">
+        <span class="campo__error" id="error-cantidad" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="fecha">Fecha</label>
+        <input class="campo__control" type="date" id="fecha" name="fecha" aria-describedby="error-fecha">
+        <span class="campo__error" id="error-fecha" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="observaciones">Observaciones (opcional)</label>
+        <textarea class="campo__control" id="observaciones" name="observaciones" rows="3" placeholder="Lote 214, fruta en buen estado"></textarea>
+      </p>
+
+      <p class="acciones-formulario">
+        <button class="boton boton--primario" type="submit">Registrar producción</button>
+        <a class="boton boton--secundario" href="panel.html">Volver al panel</a>
+      </p>
+    </form>
+
+    <p class="ayuda">Al guardar, la cantidad se suma al inventario del producto.</p>
+    <p class="ayuda">RF09 · HU-05</p>
+  </main>
+
+  <footer class="pie">
+    <p>La Granja — Sistema de gestión de fruta congelada. Datos de ejemplo.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

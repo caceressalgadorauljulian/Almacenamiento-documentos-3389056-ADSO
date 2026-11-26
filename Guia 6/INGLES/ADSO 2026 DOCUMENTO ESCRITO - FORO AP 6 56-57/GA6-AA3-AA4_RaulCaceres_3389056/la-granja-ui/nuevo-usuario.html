@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nuevo usuario — La Granja</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-pantalla="nuevo-usuario">
+  <header class="encabezado">
+    <p class="encabezado__marca">La Granja — Sistema de gestión de fruta congelada</p>
+    <p class="encabezado__usuario">Nombre Apellido — Rol</p>
+    <a class="boton-salir" href="index.html">Cerrar sesión</a>
+  </header>
+
+  <nav class="menu" aria-label="Menú principal">
+    <ul class="menu__lista" id="menu-principal"></ul>
+  </nav>
+
+  <main class="principal">
+    <h1 class="titulo">Nuevo usuario</h1>
+
+    <form class="formulario" id="formulario-nuevo-usuario" action="usuarios.html" method="get" novalidate>
+      <p class="campo">
+        <label class="campo__etiqueta" for="nombre">Nombre completo</label>
+        <input class="campo__control" type="text" id="nombre" name="nombre" autocomplete="name" aria-describedby="error-nombre">
+        <span class="campo__error" id="error-nombre" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="correo">Correo electrónico</label>
+        <input class="campo__control" type="email" id="correo" name="correo" autocomplete="email" aria-describedby="error-correo">
+        <span class="campo__error" id="error-correo" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="contrasena">Contraseña (mínimo 8 caracteres)</label>
+        <input class="campo__control" type="password" id="contrasena" name="contrasena" autocomplete="new-password" aria-describedby="error-contrasena">
+        <span class="campo__error" id="error-contrasena" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="rol">Rol</label>
+        <select class="campo__control" id="rol" name="rol" aria-describedby="error-rol">
+          <option value="">Selecciona un rol</option>
+          <option value="administrador">Administrador</option>
+          <option value="bodega">Encargado de bodega</option>
+          <option value="operario">Operario</option>
+          <option value="vendedor">Vendedor</option>
+          <option value="gerente">Gerente</option>
+        </select>
+        <span class="campo__error" id="error-rol" hidden></span>
+      </p>
+
+      <p class="acciones-formulario">
+        <button class="boton boton--primario" type="submit">Guardar usuario</button>
+        <a class="boton boton--secundario" href="usuarios.html">Cancelar</a>
+      </p>
+    </form>
+
+    <p class="ayuda">RF14 · HU-01</p>
+  </main>
+
+  <footer class="pie">
+    <p>La Granja — Sistema de gestión de fruta congelada. Datos de ejemplo.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

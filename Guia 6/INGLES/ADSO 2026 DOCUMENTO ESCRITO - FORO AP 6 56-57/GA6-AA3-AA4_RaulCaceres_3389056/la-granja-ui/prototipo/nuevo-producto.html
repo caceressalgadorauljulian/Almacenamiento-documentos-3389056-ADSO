@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nuevo producto — La Granja</title>
+</head>
+<body>
+  <header>
+    <p><strong>La Granja</strong> — Sistema de gestión de fruta congelada</p>
+    <p>Carlos Ruiz — Encargado de bodega</p>
+    <p><a href="index.html">Cerrar sesión</a></p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="panel.html">Panel</a></li>
+      <li><a href="inventario.html">Inventario</a></li>
+      <li><a href="nuevo-producto.html">Nuevo producto</a></li>
+      <li><a href="movimiento.html">Registrar movimiento</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Nuevo producto</h1>
+
+    <form action="inventario.html" method="get">
+      <p>
+        <label for="codigo">Código (obligatorio)</label><br>
+        <input type="text" id="codigo" name="codigo" placeholder="FR-006">
+      </p>
+      <p>
+        <label for="nombre">Nombre del producto (obligatorio)</label><br>
+        <input type="text" id="nombre" name="nombre" placeholder="Fresa congelada IQF">
+      </p>
+      <p>
+        <label for="categoria">Categoría (obligatorio)</label><br>
+        <select id="categoria" name="categoria">
+          <option value="">Selecciona una categoría</option>
+          <option value="fruta-entera">Fruta entera</option>
+          <option value="fruta-trozada">Fruta trozada</option>
+          <option value="pulpa">Pulpa</option>
+        </select>
+      </p>
+      <p>
+        <label for="unidad">Unidad de medida (obligatorio)</label><br>
+        <select id="unidad" name="unidad">
+          <option value="">Selecciona una unidad</option>
+          <option value="kilos">Kilos</option>
+          <option value="unidades">Unidades</option>
+        </select>
+      </p>
+      <p>
+        <label for="precio">Precio unitario (obligatorio, mayor que 0)</label><br>
+        <input type="number" id="precio" name="precio" min="0" step="0.01" value="8500">
+      </p>
+      <p>
+        <label for="stock-minimo">Stock mínimo (obligatorio)</label><br>
+        <input type="number" id="stock-minimo" name="stock_minimo" min="0" value="40">
+      </p>
+      <p>
+        <button type="submit">Guardar producto</button>
+        <a href="inventario.html">Cancelar</a>
+      </p>
+    </form>
+  </main>
+</body>
+</html>

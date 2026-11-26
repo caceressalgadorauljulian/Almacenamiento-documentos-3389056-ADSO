@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Movimiento de inventario — La Granja</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-pantalla="movimiento">
+  <header class="encabezado">
+    <p class="encabezado__marca">La Granja — Sistema de gestión de fruta congelada</p>
+    <p class="encabezado__usuario">Nombre Apellido — Rol</p>
+    <a class="boton-salir" href="index.html">Cerrar sesión</a>
+  </header>
+
+  <nav class="menu" aria-label="Menú principal">
+    <ul class="menu__lista" id="menu-principal"></ul>
+  </nav>
+
+  <main class="principal">
+    <h1 class="titulo">Registrar movimiento</h1>
+
+    <p class="mensaje mensaje--exito" id="mensaje-movimiento" role="status" hidden></p>
+
+    <form class="formulario" id="formulario-movimiento" action="movimiento.html" method="get" novalidate>
+      <p class="campo">
+        <label class="campo__etiqueta" for="producto">Producto</label>
+        <select class="campo__control" id="producto" name="producto" aria-describedby="error-producto">
+          <option value="">Selecciona un producto</option>
+        </select>
+        <span class="campo__error" id="error-producto" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="tipo">Tipo de movimiento</label>
+        <select class="campo__control" id="tipo" name="tipo" aria-describedby="error-tipo">
+          <option value="">Selecciona el tipo</option>
+          <option value="entrada">Entrada</option>
+          <option value="salida">Salida</option>
+        </select>
+        <span class="campo__error" id="error-tipo" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="cantidad">Cantidad (mayor que 0)</label>
+        <input class="campo__control" type="number" id="cantidad" name="cantidad" min="1" step="1" aria-describedby="error-cantidad">
+        <span class="campo__error" id="error-cantidad" hidden></span>
+      </p>
+
+      <p class="campo">
+        <label class="campo__etiqueta" for="fecha">Fecha</label>
+        <input class="campo__control" type="date" id="fecha" name="fecha" aria-describedby="error-fecha">
+        <span class="campo__error" id="error-fecha" hidden></span>
+      </p>
+
+      <p class="acciones-formulario">
+        <button class="boton boton--primario" type="submit">Guardar movimiento</button>
+        <a class="boton boton--secundario" href="inventario.html">Volver al inventario</a>
+      </p>
+    </form>
+
+    <div class="tabla-contenedor" id="contenedor-movimientos">
+      <table class="tabla">
+        <caption class="tabla__titulo">Últimos movimientos</caption>
+        <thead>
+          <tr>
+            <th scope="col">Fecha</th>
+            <th scope="col">Producto</th>
+            <th scope="col">Tipo</th>
+            <th scope="col">Cantidad</th>
+            <th scope="col">Usuario</th>
+          </tr>
+        </thead>
+        <tbody id="cuerpo-movimientos"></tbody>
+      </table>
+    </div>
+
+    <p class="lista-vacia" id="movimientos-vacio" hidden>No hay movimientos registrados.</p>
+
+    <p class="ayuda">RF02, RF03 · HU-04</p>
+  </main>
+
+  <footer class="pie">
+    <p>La Granja — Sistema de gestión de fruta congelada. Datos de ejemplo.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

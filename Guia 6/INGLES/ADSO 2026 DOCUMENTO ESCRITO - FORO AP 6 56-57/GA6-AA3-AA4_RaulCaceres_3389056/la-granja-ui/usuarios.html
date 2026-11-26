@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Usuarios — La Granja</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-pantalla="usuarios">
+  <header class="encabezado">
+    <p class="encabezado__marca">La Granja — Sistema de gestión de fruta congelada</p>
+    <p class="encabezado__usuario">Nombre Apellido — Rol</p>
+    <a class="boton-salir" href="index.html">Cerrar sesión</a>
+  </header>
+
+  <nav class="menu" aria-label="Menú principal">
+    <ul class="menu__lista" id="menu-principal"></ul>
+  </nav>
+
+  <main class="principal">
+    <h1 class="titulo">Usuarios</h1>
+    <p><a class="enlace" href="nuevo-usuario.html">Nuevo usuario</a></p>
+
+    <p class="mensaje mensaje--exito" id="mensaje-usuarios" role="status" hidden></p>
+
+    <div class="tabla-contenedor" id="contenedor-usuarios">
+      <table class="tabla">
+        <caption class="tabla__titulo">Usuarios registrados</caption>
+        <thead>
+          <tr>
+            <th scope="col">Nombre</th>
+            <th scope="col">Correo</th>
+            <th scope="col">Rol</th>
+            <th scope="col">Estado</th>
+            <th scope="col">Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="cuerpo-usuarios"></tbody>
+      </table>
+    </div>
+
+    <p class="lista-vacia" id="usuarios-vacio" hidden>No hay usuarios registrados.</p>
+
+    <p class="ayuda">Los usuarios no se eliminan: se desactivan. Cada acción pide confirmación con el nombre del usuario.</p>
+    <p class="ayuda">RF14, RF15 · HU-01, HU-11</p>
+
+    <dialog class="dialogo" id="dialogo-usuario" aria-labelledby="dialogo-titulo">
+      <h2 class="dialogo__titulo" id="dialogo-titulo">Confirmar acción</h2>
+      <p class="dialogo__texto" id="dialogo-texto"></p>
+      <p id="dialogo-campo-rol" hidden>
+        <label class="campo__etiqueta" for="dialogo-rol">Nuevo rol</label>
+        <select class="campo__control" id="dialogo-rol">
+          <option value="administrador">Administrador</option>
+          <option value="bodega">Encargado de bodega</option>
+          <option value="operario">Operario</option>
+          <option value="vendedor">Vendedor</option>
+          <option value="gerente">Gerente</option>
+        </select>
+      </p>
+      <div class="dialogo__acciones">
+        <button class="boton boton--secundario" type="button" id="dialogo-cancelar">Cancelar</button>
+        <button class="boton boton--primario" type="button" id="dialogo-confirmar">Confirmar</button>
+      </div>
+    </dialog>
+  </main>
+
+  <footer class="pie">
+    <p>La Granja — Sistema de gestión de fruta congelada. Datos de ejemplo.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

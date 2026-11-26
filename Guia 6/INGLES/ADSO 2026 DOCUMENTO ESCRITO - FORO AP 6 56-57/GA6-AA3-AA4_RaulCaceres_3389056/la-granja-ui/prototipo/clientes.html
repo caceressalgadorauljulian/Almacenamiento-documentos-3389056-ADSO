@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clientes — La Granja</title>
+</head>
+<body>
+  <header>
+    <p><strong>La Granja</strong> — Sistema de gestión de fruta congelada</p>
+    <p>Andrés Molina — Vendedor</p>
+    <p><a href="index.html">Cerrar sesión</a></p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="panel.html">Panel</a></li>
+      <li><a href="clientes.html">Clientes</a></li>
+      <li><a href="nuevo-cliente.html">Nuevo cliente</a></li>
+      <li><a href="nueva-venta.html">Nueva venta</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Clientes</h1>
+
+    <form action="clientes.html" method="get">
+      <p>
+        <label for="buscar">Buscar por nombre o documento</label><br>
+        <input type="search" id="buscar" name="buscar" placeholder="Comercial El Rosal o 900123456">
+      </p>
+      <p>
+        <button type="submit">Buscar</button>
+      </p>
+    </form>
+
+    <p>
+      <a href="nuevo-cliente.html">Nuevo cliente</a> |
+      <a href="nueva-venta.html">Nueva venta</a>
+    </p>
+
+    <table>
+      <caption>Clientes registrados</caption>
+      <thead>
+        <tr>
+          <th scope="col">Nombre</th>
+          <th scope="col">Documento</th>
+          <th scope="col">Teléfono</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Comercial El Rosal</td>
+          <td>900123456</td>
+          <td>310 555 8899</td>
+        </tr>
+        <tr>
+          <td>Distribuidora La Cosecha</td>
+          <td>901555222</td>
+          <td>320 411 7733</td>
+        </tr>
+        <tr>
+          <td>Heladería Polar</td>
+          <td>52458963</td>
+          <td>300 987 1122</td>
+        </tr>
+        <tr>
+          <td>Mercado Central</td>
+          <td>1020334556</td>
+          <td>315 220 9080</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <section>
+      <h2>Historial de compras de Comercial El Rosal</h2>
+      <table>
+        <caption>Compras del cliente</caption>
+        <thead>
+          <tr>
+            <th scope="col">Fecha</th>
+            <th scope="col">Comprobante</th>
+            <th scope="col">Total</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>18/11/2026</td>
+            <td>N.º 00125</td>
+            <td>$ 425.000</td>
+          </tr>
+          <tr>
+            <td>12/11/2026</td>
+            <td>N.º 00118</td>
+            <td>$ 218.500</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>
